@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIALS — Apprenez et pratiquez les langues par le dialogue avec l'IA</title>
+
+    <meta name="description" content="DIALS est votre partenaire IA pour pratiquer les langues vivantes à l'écrit et à l'oral : dialogues immersifs avec correction en direct, flashcards intelligentes, QCM et préparation aux examens.">
+    <link rel="canonical" href="https://www.dials.be/">
+
+    <!-- Open Graph / Partage -->
+    <meta property="og:title" content="DIALS — Pratiquez les langues par le dialogue avec l'IA">
+    <meta property="og:description" content="Dialogues réalistes corrigés en temps réel, synthèse vocale, flashcards et QCM adaptés à votre niveau (A2 à C1).">
+    <meta property="og:image" content="https://www.dials.be/img/banner.png">
+    <meta property="og:url" content="https://www.dials.be/">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-hover': '#1E293B',
+                        mint: '#10B981',
+                        'mint-hover': '#059669',
+                        surface: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F8FAFC;
+            color: #0F172A;
+            -webkit-font-smoothing: antialiased;
+        }
+        .blob-mint { position: absolute; top: 0%; left: 10%; width: 600px; height: 600px; background: rgba(16, 185, 129, 0.14); filter: blur(140px); border-radius: 50%; z-index: 0; }
+        .blob-navy { position: absolute; top: 35%; right: 0%; width: 650px; height: 650px; background: rgba(15, 23, 42, 0.08); filter: blur(150px); border-radius: 50%; z-index: 0; }
+    </style>
+</head>
+<body class="bg-surface text-navy antialiased relative overflow-x-hidden">
+
+<div class="blob-mint pointer-events-none"></div>
+<div class="blob-navy pointer-events-none"></div>
+
+<!-- HEADER -->
+<header class="relative z-20 bg-navy text-white py-3.5 px-6 shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-3">
+            <div class="bg-white px-2.5 py-1.5 rounded-xl shadow-sm flex items-center">
+                <img src="img/brand.png" alt="DIALS" class="h-7 object-contain">
+            </div>
+            <span class="text-xs sm:text-sm font-extrabold tracking-tight text-white">Pratique des langues par IA</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-xs font-bold text-slate-300 uppercase tracking-wider">
+            <a href="#presentation" class="hover:text-mint transition">Présentation</a>
+            <a href="#fonctionnalites" class="hover:text-mint transition">Fonctionnalités</a>
+            <a href="#installation" class="hover:text-mint transition">Installer l'App</a>
+            <a href="tarifs.html" class="hover:text-mint transition">Abonnements</a>
+            <a href="faq.html" class="hover:text-mint transition">FAQ</a>
+        </nav>
+
+        <a href="https://app.dials.be" target="_blank" rel="noopener noreferrer" class="bg-mint hover:bg-mint-hover text-white font-extrabold text-xs px-4 py-2.5 rounded-xl shadow transition flex items-center gap-1.5">
+            <span>Ouvrir DIALS</span> <span>&rarr;</span>
+        </a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="relative z-10 max-w-7xl mx-auto px-6 pt-12 pb-16">
+    <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-extrabold px-4 py-1.5 rounded-full mb-6">
+                <span>Anglais • Espagnol • Allemand • Italien • Néerlandais • Portugais</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl font-black text-navy tracking-tight leading-[1.15] mb-5">
+                Osez parler et écrire une langue étrangère, <span class="text-mint">sans blocage.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                DIALS vous entraîne en conditions réelles grâce à des interlocuteurs IA réalistes, une correction grammaticale et lexicale instantanée, la synthèse vocale et vos propres listes de vocabulaire.
+            </p>
+
+            <!-- ACCÈS & DÉMARRAGE RAPIDE -->
+            <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm mb-8 text-left">
+                <div class="flex flex-wrap items-center gap-2 mb-3">
+                    <span class="bg-mint text-white text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider">Accès immédiat</span>
+                    <span class="text-xs font-bold text-slate-600">Quotas gratuits inclus dès l'inscription • Web, Android &amp; iOS</span>
+                </div>
+                <div class="grid sm:grid-cols-3 gap-3 text-xs">
+                    <div class="bg-surface p-3 rounded-xl border border-slate-200">
+                        <span class="font-black text-navy block mb-1">1. Créez votre compte</span>
+                        <span class="text-slate-600">Choisissez votre langue cible et votre niveau (A2 à C1).</span>
+                    </div>
+                    <div class="bg-surface p-3 rounded-xl border border-slate-200">
+                        <span class="font-black text-navy block mb-1">2. Dialoguez &amp; Révisez</span>
+                        <span class="text-slate-600">Discutez à l'écrit ou à la voix, révisez par flashcards et QCM.</span>
+                    </div>
+                    <div class="bg-surface p-3 rounded-xl border border-slate-200">
+                        <span class="font-black text-navy block mb-1">3. Installez sur mobile</span>
+                        <span class="text-slate-600">Ajoutez DIALS sur votre écran d'accueil comme une app native.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                <a href="https://app.dials.be" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-hover text-white font-extrabold px-7 py-3.5 rounded-2xl shadow-lg transition">
+                    <span>Accéder à l'application</span> <span>&rarr;</span>
+                </a>
+                <a href="tarifs.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-navy font-bold px-6 py-3.5 rounded-2xl border border-slate-200 shadow-xs transition">
+                    <span>Découvrir les abonnements</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- VISUEL / CARTE APERÇU -->
+        <div class="lg:col-span-5 flex justify-center">
+            <div class="w-full max-w-md bg-white rounded-3xl border border-slate-200 shadow-xl p-6 space-y-4">
+                <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                    <div class="flex items-center gap-2.5">
+                        <img src="img/logo.png" alt="Logo DIALS" class="h-8 object-contain">
+                        <div>
+                            <p class="text-xs font-extrabold text-navy">Dialogue Libre • Niveau B1</p>
+                            <p class="text-[11px] text-slate-500">Interlocuteur : Médecin • Humeur : Friendly</p>
+                        </div>
+                    </div>
+                    <span class="bg-emerald-50 text-mint-hover border border-emerald-200 text-[10px] font-bold px-2.5 py-1 rounded-full">Voix active</span>
+                </div>
+
+                <div class="space-y-2.5 text-xs">
+                    <div class="bg-surface border border-slate-200 rounded-2xl rounded-bl-sm p-3 text-navy">
+                        Hello! What brings you in today? How long have you had these symptoms?
+                    </div>
+                    <div class="bg-navy text-white rounded-2xl rounded-br-sm p-3 ml-6">
+                        <span class="line-through text-rose-300">I have</span> <span class="text-emerald-300 font-semibold">I've had</span> a sore throat since yesterday morning.
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2 pt-1 text-[11px]">
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5">
+                        <span class="font-bold text-navy block mb-0.5">Grammaire</span>
+                        <span class="text-slate-700">Utilise le present perfect (« I've had ») avec « since ».</span>
+                    </div>
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5">
+                        <span class="font-bold text-navy block mb-0.5">Vocabulaire</span>
+                        <span class="text-slate-700">« Sore throat » est l'expression exacte pour un mal de gorge.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PRÉSENTATION -->
+<section id="presentation" class="relative z-10 max-w-7xl mx-auto px-6 py-10">
+    <div class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 shadow-xs grid md:grid-cols-2 gap-8 items-center">
+        <div class="space-y-3">
+            <span class="bg-slate-100 text-navy text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Pourquoi DIALS ?</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-navy">Un entraînement actif, ciblé sur vos vrais besoins</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+                Contrairement aux exercices figés, DIALS adapte chaque échange à votre niveau (A2, B1, B2, C1), au rôle choisi (collègue, serveur, médecin, recruteur, voisin...) et aux mots de vocabulaire que vous souhaitez mémoriser.
+            </p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4 text-xs">
+            <div class="bg-surface p-4 rounded-2xl border border-slate-200">
+                <h3 class="font-extrabold text-navy text-sm mb-1">Correction bienveillante</h3>
+                <p class="text-slate-600 leading-relaxed">Chaque message envoyé est analysé séparément sur la grammaire, le vocabulaire et la cohérence du dialogue.</p>
+            </div>
+            <div class="bg-surface p-4 rounded-2xl border border-slate-200">
+                <h3 class="font-extrabold text-navy text-sm mb-1">Listes sur mesure</h3>
+                <p class="text-slate-600 leading-relaxed">Importez vos propres listes de mots : l'IA les intègre naturellement dans la conversation pour ancrer leur sens en contexte.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FONCTIONNALITÉS -->
+<section id="fonctionnalites" class="relative z-10 max-w-7xl mx-auto px-6 py-12">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="bg-emerald-50 text-mint-hover border border-emerald-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Modules d'apprentissage</span>
+        <h2 class="text-3xl font-black text-navy mt-3 mb-3">Une méthode complète dans une seule application</h2>
+        <p class="text-slate-600 text-sm">Alternez entre pratique conversationnelle libre, révision espacée et évaluation.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-xs">
+            <div class="w-10 h-10 bg-navy text-white rounded-xl flex items-center justify-center font-bold mb-4">💬</div>
+            <h3 class="font-black text-navy text-base mb-2">Dialogue Libre &amp; Vocal</h3>
+            <p class="text-slate-600 text-xs leading-relaxed">19 rôles d'interlocuteurs, dictée vocale, écoute audio avec vitesse réglable et traduction instantanée par appui maintenu.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-xs">
+            <div class="w-10 h-10 bg-mint text-white rounded-xl flex items-center justify-center font-bold mb-4">🎓</div>
+            <h3 class="font-black text-navy text-base mb-2">Entretien &amp; Examens</h3>
+            <p class="text-slate-600 text-xs leading-relaxed">Préparez un oral d'école, un examen de langue ou un entretien professionnel avec un examinateur IA structuré.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-xs">
+            <div class="w-10 h-10 bg-navy text-white rounded-xl flex items-center justify-center font-bold mb-4">🗂️</div>
+            <h3 class="font-black text-navy text-base mb-2">Flashcards &amp; Tests</h3>
+            <p class="text-slate-600 text-xs leading-relaxed">Créez et révisez vos cartes mémoire recto-verso, puis validez vos acquis avec des sessions de test ciblées.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-xs">
+            <div class="w-10 h-10 bg-mint text-white rounded-xl flex items-center justify-center font-bold mb-4">✅</div>
+            <h3 class="font-black text-navy text-base mb-2">QCM Adaptatifs</h3>
+            <p class="text-slate-600 text-xs leading-relaxed">Testez votre compréhension grammaticale et lexicale grâce à des questionnaires générés selon votre niveau.</p>
+        </div>
+    </div>
+</section>
+
+<!-- INSTALLATION SUR MOBILE & ORDINATEUR -->
+<section id="installation" class="relative z-10 max-w-7xl mx-auto px-6 py-12">
+    <div class="bg-navy text-white rounded-3xl p-8 sm:p-12 shadow-xl">
+        <div class="max-w-3xl mb-8">
+            <span class="bg-mint text-white text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">Application Web Progressive (PWA)</span>
+            <h2 class="text-3xl font-black mt-3 mb-3">Installez DIALS sur votre smartphone ou ordinateur</h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+                Aucune boutique d'applications requise : ouvrez DIALS dans votre navigateur et installez-le en un geste sur votre écran d'accueil pour un accès plein écran.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 text-xs">
+            <div class="bg-navy-hover border border-slate-700 rounded-2xl p-5 space-y-2">
+                <h3 class="font-extrabold text-mint text-sm">Android (Chrome / Edge)</h3>
+                <ol class="list-decimal list-inside space-y-1.5 text-slate-300">
+                    <li>Ouvrez <strong class="text-white">app.dials.be</strong> dans Chrome.</li>
+                    <li>Appuyez sur <strong class="text-white">Installer Dials</strong> en haut de l'écran ou sur le menu <strong class="text-white">⋮</strong>.</li>
+                    <li>Sélectionnez <strong class="text-white">Installer l'application</strong>.</li>
+                </ol>
+            </div>
+
+            <div class="bg-navy-hover border border-slate-700 rounded-2xl p-5 space-y-2">
+                <h3 class="font-extrabold text-mint text-sm">iPhone &amp; iPad (Safari)</h3>
+                <ol class="list-decimal list-inside space-y-1.5 text-slate-300">
+                    <li>Ouvrez <strong class="text-white">app.dials.be</strong> dans Safari.</li>
+                    <li>Appuyez sur le bouton <strong class="text-white">Partager</strong>.</li>
+                    <li>Choisissez <strong class="text-white">Sur l'écran d'accueil</strong> puis <strong class="text-white">Ajouter</strong>.</li>
+                </ol>
+            </div>
+
+            <div class="bg-navy-hover border border-slate-700 rounded-2xl p-5 space-y-2">
+                <h3 class="font-extrabold text-mint text-sm">Ordinateur (Windows / Mac)</h3>
+                <ol class="list-decimal list-inside space-y-1.5 text-slate-300">
+                    <li>Ouvrez <strong class="text-white">app.dials.be</strong> dans Chrome, Edge ou Safari.</li>
+                    <li>Cliquez sur l'icône d'installation dans la barre d'adresse (ou <strong class="text-white">Fichier &rarr; Ajouter au Dock</strong> sur Mac).</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="https://app.dials.be" target="_blank" rel="noopener noreferrer" class="bg-mint hover:bg-mint-hover text-white font-extrabold text-sm px-6 py-3.5 rounded-2xl shadow transition">
+                Lancer DIALS maintenant &rarr;
+            </a>
+            <a href="tarifs.html" class="bg-white/10 hover:bg-white/20 text-white font-bold text-sm px-6 py-3.5 rounded-2xl border border-white/15 transition">
+                Voir les formules d'abonnement
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="relative z-10 border-t border-slate-200 bg-white py-10 text-xs text-slate-500 mt-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+            <img src="img/brand.png" alt="DIALS" class="h-6 object-contain">
+            <span>© 2026 DIALS — Tous droits réservés.</span>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 font-semibold text-navy">
+            <a href="https://app.dials.be" target="_blank" rel="noopener noreferrer" class="text-mint-hover hover:underline">Accéder à l'app</a>
+            <span>•</span>
+            <a href="tarifs.html" class="hover:underline">Abonnements</a>
+            <span>•</span>
+            <a href="faq.html" class="hover:underline">FAQ</a>
+            <span>•</span>
+            <a href="privacy/index.html" class="hover:underline">Confidentialité</a>
+            <span>•</span>
+            <a href="terms/index.html" class="hover:underline">Conditions d'utilisation</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
